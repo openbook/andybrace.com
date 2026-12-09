@@ -40,13 +40,13 @@ const styles = stylex.create({
     paddingInline: space.gutter,
     maxWidth: `calc(${space.measure} + 2 * ${space.gutter})`,
   },
-  // The same on narrow screens. On wide ones Halves supplies the side padding, and the text takes
-  // most of its half.
+  // The same on narrow screens. On wide ones Halves supplies the side padding. The text fills its
+  // half up to the reading width, and beyond that takes 90% of it.
   half: {
     paddingInline: { default: space.gutter, [media.wide]: 0 },
     maxWidth: {
       default: `calc(${space.measure} + 2 * ${space.gutter})`,
-      [media.wide]: '90%',
+      [media.wide]: `max(${space.measure}, 90%)`,
     },
     gridColumn: { default: null, [media.wide]: '1' },
   },
