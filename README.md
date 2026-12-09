@@ -35,7 +35,7 @@ The site says it's accessible and fast. Each claim has a check, and `npm run ver
 
 | Claim | Check | Where |
 | --- | --- | --- |
-| Meets WCAG 2.2 AA | axe on desktop and mobile | `tests/a11y.spec.ts` |
+| Targets WCAG 2.2 AA | axe on desktop and mobile, plus the manual checks below | `tests/a11y.spec.ts` |
 | Components use accessible markup | ESLint jsx-a11y strict rules | `eslint.config.js` |
 | Works at 320px wide | Reflow test | `tests/a11y.spec.ts` |
 | Images, demos and maps have a text equivalent | Image alt (axe), embed captions | `tests/a11y.spec.ts`, `tests/media.spec.ts` |
@@ -76,6 +76,6 @@ This repo is public, and AI agents write much of the code and copy in it. Every 
 2. **Word denylist.** The hook checks added lines and file names for client names and phrases that aren't cleared for publication. The list lives outside the repo, because a public list of names I'm not naming would defeat the point. If the list is missing, the hook blocks the commit rather than skip the check.
 3. **Secrets.** gitleaks scans the staged changes for API keys, tokens and private keys. A secret pushed to a public repo has to be rotated, so the hook stops it before the commit exists.
 
-Client work on the site stays anonymous unless the client has agreed to be named.
+The Experience section names organisations at the level of a CV: who I worked for, my role, and links to pages that are already public. Anything beyond that stays anonymous unless the client has agreed to it.
 
 Anyone can skip a local hook with `git commit --no-verify`. The agent rules in AGENTS.md block that for agents, and CI runs the path and secret checks again on every pull request, along with `npm run verify` ([decision 0024](docs/decisions/0024-ci-on-github-actions.md)). The client-name check runs only locally, because CI logs are public.

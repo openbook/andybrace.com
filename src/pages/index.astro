@@ -4,7 +4,8 @@ import Hero from '../components/Hero';
 import HowICanHelp from '../components/HowICanHelp';
 import WhatIBring from '../components/WhatIBring';
 import WorkingWithAI from '../components/WorkingWithAI';
-import BestWork from '../components/BestWork';
+import Experience from '../components/Experience';
+import Halves from '../components/Halves';
 import Contact from '../components/Contact';
 import Footer from '../components/Footer';
 
@@ -15,10 +16,12 @@ const oneLiner =
 <Layout title="Andy Brace" description={oneLiner}>
   <main>
     <Hero name="Andy Brace" oneLiner={oneLiner} />
-    <HowICanHelp />
-    <WhatIBring />
-    <WorkingWithAI />
-    <BestWork />
+    <Halves>
+      <HowICanHelp />
+      <WhatIBring />
+      <Experience />
+      <WorkingWithAI />
+    </Halves>
     <Contact />
   </main>
   <Footer />

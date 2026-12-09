@@ -21,7 +21,8 @@ export default defineConfig({
   integrations: [react()],
   // CSS as a file, not an inline <style>, so the CSP can allow styles from 'self' only.
   build: { inlineStylesheets: 'never' },
-  server: { headers },
+  // Not in `astro dev`: its live reload needs inline scripts and styles, which the policy blocks.
+  server: process.argv.includes('dev') ? {} : { headers },
   vite: {
     plugins: [stylex.vite({ useCSSLayers: true })],
   },

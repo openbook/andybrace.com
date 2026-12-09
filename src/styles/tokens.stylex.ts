@@ -24,4 +24,11 @@ export const text = stylex.defineVars({
 export const space = stylex.defineVars({
   gutter: 'clamp(1.25rem, 5vw, 4rem)',
   measure: '42rem',
+  // Between the two halves of the page on wide screens.
+  halvesGap: 'clamp(3rem, 7vw, 8rem)',
+});
+
+// Wide enough for two columns of text side by side. In rem, so zooming in returns to one column.
+export const media = stylex.defineConsts({
+  wide: '@media (min-width: 70rem)',
 });
