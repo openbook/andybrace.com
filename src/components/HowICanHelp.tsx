@@ -2,7 +2,7 @@ import Section from './Section';
 
 export default function HowICanHelp() {
   return (
-    <Section id="how-i-can-help" heading="How I can help">
+    <Section id="how-i-can-help" heading="How I can help" half="left">
       <p>
         I've worked as a full-stack developer for over 20 years. These days that's mostly
         TypeScript: web apps in React, Next.js, Svelte and SvelteKit, mobile apps in React Native,
@@ -10,9 +10,9 @@ export default function HowICanHelp() {
         happy to learn it.
       </p>
       <p>
-        You'll know your subject and your users better than I do. I can get up to speed with both
-        quickly, and with any new tools the project needs. Then I can help you take an idea from a
-        first prototype to something live that's fast, accessible and properly tested.
+        I can get up to speed quickly with your subject, your users and any new tools your project
+        needs. Then I can help you take an idea from a first prototype to something live that's
+        fast, accessible and properly tested.
       </p>
     </Section>
   );

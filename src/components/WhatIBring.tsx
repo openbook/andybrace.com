@@ -1,8 +1,9 @@
+import Link from './Link';
 import Section from './Section';
 
 export default function WhatIBring() {
   return (
-    <Section id="what-i-bring" heading="What I bring">
+    <Section id="what-i-bring" heading="What I bring" half="left">
       <ul>
         <li>
           <strong>Discovery: working out what to build.</strong> Questioning the brief, helping you
@@ -24,7 +25,8 @@ export default function WhatIBring() {
         </li>
         <li>
           <strong>Built for everyone.</strong> Performance, accessibility (WCAG 2.2) and testing,
-          functional and non-functional.
+          functional and non-functional. I'm currently taking Sara Soueidan's{' '}
+          <Link href="https://practical-accessibility.today/">Practical Accessibility</Link> course.
         </li>
         <li>
           <strong>Working across the team.</strong> Explaining technical decisions in plain terms,

@@ -9,7 +9,7 @@ Follow [docs/coding-standards.md](docs/coding-standards.md): components and mark
 ## Copy
 
 - Page copy comes from signed-off text. Don't rewrite it or change its voice. If copy is missing, leave a clear placeholder and say so.
-- **Never name a client.** Use the anonymous wording you're given. The pre-commit denylist will block names that slip through. Commit messages and PR descriptions are public too, and the denylist only checks file changes, so check them yourself.
+- **Name a client only where the signed-off copy names it.** The Experience section names organisations at the level of a CV: who the work was for, the role, and links to pages that are already public. Everywhere else, use the anonymous wording you're given. Never add a name, a detail or a link of your own. The pre-commit denylist will block names that aren't cleared. Commit messages and PR descriptions are public too, and the denylist only checks file changes, so check them yourself.
 - Write plainly. Avoid em dashes, filler and stock AI phrasing.
 - Explain a choice by what it does for the code, the site or its visitors.
 

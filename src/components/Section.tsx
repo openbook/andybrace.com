@@ -6,13 +6,15 @@ import { text } from '../styles/tokens.stylex';
 type Props = {
   id: string;
   heading: string;
+  // Which half of the page the section sits in on wide screens, when it is inside Halves.
+  half?: 'left' | 'right';
   children: ReactNode;
 };
 
-export default function Section({ id, heading, children }: Props) {
+export default function Section({ id, heading, half, children }: Props) {
   const headingId = `${id}-heading`;
   return (
-    <Column as="section" id={id} labelledBy={headingId} xstyle={styles.section}>
+    <Column as="section" id={id} labelledBy={headingId} half={half} xstyle={styles.section}>
       <h2 id={headingId} {...stylex.props(styles.heading)}>
         {heading}
       </h2>
