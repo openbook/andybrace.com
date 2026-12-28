@@ -18,10 +18,10 @@
     "verify": "npm run format:check && npm run check && npm run lint && npm run test:a11y && npm run test:lighthouse"
   },
   "dependencies": {
-    "@astrojs/react": "^7.1.10",
+    "@astrojs/react": "^7.1.11",
     "@fontsource-variable/outfit": "^5.3.1",
     "@stylexjs/stylex": "^0.19.2",
-    "astro": "^7.5.2",
+    "astro": "^7.5.3",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },
@@ -41,7 +41,7 @@
     "prettier": "^3.10.3",
     "prettier-plugin-astro": "^1.1.2",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.76.0"
+    "typescript-eslint": "^8.77.0"
   },
   "overrides": {
     "minimatch@^10": "^11.0.8"
